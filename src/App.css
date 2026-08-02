@@ -1,0 +1,88 @@
+/* General styling for the entire body of the webpage */
+body {
+  margin: 0;
+  background-color: #f4f6f8; /* Soft light gray background */
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #333; /* Dark gray text color for readability */
+}
+
+/* Centers the main container on the screen and limits its max width */
+.app-container {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Styling for the main heading title */
+.app-title {
+  font-size: 2rem;
+  color: #1a202c;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+/* Styling for the top-level lifted state counter */
+.counter {
+  text-align: center;
+  color: #4a5568;
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+/* Flexbox container to stack the student cards vertically with spacing */
+.cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Individual card styling */
+.student-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+  cursor: pointer; /* Indicates the card is clickable */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease; /* Smooth hover effect */
+}
+
+/* Hover effect when the user moves their mouse over a card */
+.student-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  border-color: #cbd5e0;
+}
+
+/* Student name heading styling */
+.student-name {
+  margin: 0 0 8px 0;
+  color: #2b6cb0;
+  font-size: 1.25rem;
+}
+
+/* General text styling for cohort and skill level */
+.student-info {
+  margin: 4px 0;
+  color: #4a5568;
+  font-size: 0.95rem;
+}
+
+/* Container for hidden details (bio & github) that appear when expanded */
+.student-details {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #edf2f7; /* Divider line separating basic info and details */
+}
+
+/* Styling for the external GitHub profile links */
+.github-link {
+  color: #3182ce;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.github-link:hover {
+  text-decoration: underline;
+}
